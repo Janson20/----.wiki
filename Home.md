@@ -2,3 +2,4 @@
 ## 主要信息
 * [编程语言:Python](https://www.python.org/)
 * [源码位置](https://github.com/Janson20/----)
+* [下载安装程序](https://github.com/Janson20/----/releases)
