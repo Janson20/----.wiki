@@ -4,7 +4,7 @@
 * [编程语言:Python](https://www.python.org/)
 * [源码位置](https://github.com/Janson20/----)
 * [下载安装程序](https://github.com/Janson20/----/releases)
-* [许可证](https://github.com/Janson20/----/blob/main/%E7%BC%96%E8%AF%91/LICENCE.txt)
+* [许可证](https://github.com/Janson20/----/wiki/LICENCE)
 * [隐私协议](https://github.com/Janson20/----/wiki/%E9%9A%90%E7%A7%81%E5%8D%8F%E8%AE%AE)
 * [举报问题](https://github.com/Janson20/----/issues)
 ### 重要信息
