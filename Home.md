@@ -1,0 +1,4 @@
+# 欢迎使用记单词程序帮助页面
+## 主要信息
+* [编程语言:Python](https://www.python.org/)
+* [源码位置](https://github.com/Janson20/----)
